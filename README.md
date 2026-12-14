@@ -13,7 +13,7 @@ curl -sL https://raw.githubusercontent.com/Sochamroun/yt-dlp_termux/refs/heads/m
 ```
 ## Webpage Video
 ```bash
-curl -#LO https://raw.githubusercontent.com/Sochamroun/yt-dlp_termux/refs/heads/main/website.py
+curl -#LO https://raw.githubusercontent.com/Sochamroun/yt-dlp_termux/refs/heads/main/webpage.py && python webpage.py
 ```
 * Run python website.py
 ## Tools 
